@@ -2,27 +2,27 @@
 class Si < Formula
   desc "Markdown into animated, fluid HTML slide decks, articles, guides and mind maps"
   homepage "https://github.com/felipeg48/simple-ideas"
-  version "5.14.1"
+  version "5.15.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/felipeg48/simple-ideas/releases/download/v5.14.1/si_v5.14.1_darwin_arm64"
-      sha256 "2c7fe9f0b3fc9faa102a18312b8a01b1aab3a64fda6699d60cb2ab7b135672ca"
+      url "https://github.com/felipeg48/simple-ideas/releases/download/v5.15.0/si_v5.15.0_darwin_arm64"
+      sha256 "71e404399183d0666d7283651f636ecfcc429ccf5ea1419d02ec0fa3fddb6682"
     end
     on_intel do
-      url "https://github.com/felipeg48/simple-ideas/releases/download/v5.14.1/si_v5.14.1_darwin_amd64"
-      sha256 "ffcbe9ea26007a8e6fe97e60af650664e05dca7502fa205fb83eddfa468d457a"
+      url "https://github.com/felipeg48/simple-ideas/releases/download/v5.15.0/si_v5.15.0_darwin_amd64"
+      sha256 "5df5eb55b3ad2a0a9c144645e2ec974166e1c048b0b2f414aa766bebddd2a641"
     end
   end
   on_linux do
     on_arm do
-      url "https://github.com/felipeg48/simple-ideas/releases/download/v5.14.1/si_v5.14.1_linux_arm64"
-      sha256 "b1934bc2a59bc9812d26f99a38a783aafc5377c7ac71a34a9072b35c569182dc"
+      url "https://github.com/felipeg48/simple-ideas/releases/download/v5.15.0/si_v5.15.0_linux_arm64"
+      sha256 "93306351407826c68072ebfb62a4c44da2c9ef8ebc1626ae22c2bf417fa486ab"
     end
     on_intel do
-      url "https://github.com/felipeg48/simple-ideas/releases/download/v5.14.1/si_v5.14.1_linux_amd64"
-      sha256 "679ae8e13d12aa7a71a2d13299631917d1b815fc02567009e9ff6e53801dc236"
+      url "https://github.com/felipeg48/simple-ideas/releases/download/v5.15.0/si_v5.15.0_linux_amd64"
+      sha256 "5c7a3eb0bcf6a431d7349a1c12800e031243440b4e8f808740411f8516d27bd6"
     end
   end
 
