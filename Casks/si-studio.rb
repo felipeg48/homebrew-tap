@@ -1,7 +1,7 @@
 # Written by simple-ideas' packaging/homebrew.sh on every release; do not edit.
 cask "si-studio" do
-  version "6.8.0"
-  sha256 "94e4d3b136744a3257321114715426556e9d278a01fac9a9e7d8f0e42a782fd1"
+  version "6.8.1"
+  sha256 "1042ce9b39849fa6198e09d0037f254aabd45bcec4fa16c67c607285d90f2a53"
 
   url "https://github.com/felipeg48/simple-ideas/releases/download/v#{version}/si-Studio-#{version}-macos.zip"
   name "si Studio"
